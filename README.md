@@ -1,6 +1,7 @@
-<p><img width="100%" src="./assets/cover.svg" alt="leedcee — Go Backend Developer"/></p>
+<p><a href="https://leedcee.github.io/"><img width="100%" src="./assets/cover.svg" alt="leedcee — Go Backend Developer"/></a></p>
 
 <p align="center">
+  <a href="https://leedcee.github.io/"><img src="./assets/portfolio.svg" alt="Портфолио"/></a><br>
   <a href="https://t.me/leedcee"><picture><source media="(max-width: 760px)" srcset="./assets/telegram-sm.svg"><img src="./assets/telegram.svg" alt="Telegram"/></picture></a> <a href="mailto:i.waytodied.i@gmail.com"><picture><source media="(max-width: 760px)" srcset="./assets/mail-sm.svg"><img src="./assets/mail.svg" alt="Почта"/></picture></a> <a href="https://github.com/leedcee/leedcee/blob/main/assets/resume.pdf"><picture><source media="(max-width: 760px)" srcset="./assets/resume-sm.svg"><img src="./assets/resume.svg" alt="Резюме"/></picture></a>
 </p>
 
