@@ -1,48 +1,13 @@
-<img src="./assets/header.svg" width="100%" alt="Константин Дьяков — Go Backend Developer, @leedcee" />
+<p><img width="100%" src="./assets/cover.svg" alt="leedcee — Go Backend Developer"/></p>
 
 <p align="center">
-  <a href="https://t.me/leedcee"><b>Telegram</b></a>　·　<a href="mailto:i.waytodied.i@gmail.com"><b>Почта</b></a>　·　<a href="https://github.com/leedcee/leedcee/blob/main/assets/resume.pdf"><b>Резюме ↗</b></a>
+  <a href="https://t.me/leedcee"><picture><source media="(max-width: 760px)" srcset="./assets/telegram-sm.svg"><img src="./assets/telegram.svg" alt="Telegram"/></picture></a> <a href="mailto:i.waytodied.i@gmail.com"><picture><source media="(max-width: 760px)" srcset="./assets/mail-sm.svg"><img src="./assets/mail.svg" alt="Почта"/></picture></a> <a href="https://github.com/leedcee/leedcee/blob/main/assets/resume.pdf"><picture><source media="(max-width: 760px)" srcset="./assets/resume-sm.svg"><img src="./assets/resume.svg" alt="Резюме"/></picture></a>
 </p>
 
-Пишу бэкенд на **Go** и учусь в СамГТУ. Больше всего меня интересует, что происходит с запросом при сбое. Как доставить заказ, если ресторан временно недоступен? Как понять, почему сайт открывается у всех, кроме тебя?
+<p>Пишу бэкенд на <b>Go</b> и учусь в СамГТУ. В проектах занимаюсь надёжной доставкой событий и диагностикой сетевых сбоев.</p>
 
-**Ищу стажировку или junior-позицию в Go-разработке.**
+<p><b>Ищу стажировку или junior-позицию в Go-разработке.</b></p>
 
-### Избранные проекты
+<table><tr><td width="50%" valign="top"><a href="https://github.com/leedcee/restaurant-delivery-microservices"><picture><source media="(max-width: 760px)" srcset="./assets/small0.svg"><img width="100%" src="./assets/project0.svg" alt="Restaurant Delivery"/></picture></a><p>Сервис сохраняет заказ и обновляет остатки в одной транзакции. При сбое повторяет отправку заказа.</p><a href="https://github.com/leedcee/restaurant-delivery-microservices/blob/main/docs/rendered/order-sequence.svg">Схема заказа ↗</a></td><td width="50%" valign="top"><a href="https://github.com/leedcee/uplinkwatch"><picture><source media="(max-width: 760px)" srcset="./assets/small1.svg"><img width="100%" src="./assets/project1.svg" alt="UplinkWatch"/></picture></a><p>Монитор проверяет сайт с компьютера пользователя и показывает, на каком этапе произошёл сбой.</p><a href="https://github.com/leedcee/uplinkwatch/blob/main/docs/images/local-dashboard.png">Панель мониторинга ↗</a></td></tr></table>
 
-<table>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://github.com/leedcee/restaurant-delivery-microservices"><img width="74" src="./assets/order.svg" alt="🍽️" /></a></td>
-<td width="84%">
-<strong><a href="https://github.com/leedcee/restaurant-delivery-microservices">Restaurant Delivery Platform</a></strong> · сервис доставки еды
-<p>В дипломном проекте я объединил создание заказа, списание остатков и запись события в одну транзакцию PostgreSQL. Если ресторан не отвечает, фоновый обработчик повторяет отправку с увеличивающимися интервалами.</p>
-<a href="https://github.com/leedcee/restaurant-delivery-microservices/blob/main/docs/rendered/order-sequence.svg">Путь заказа ↗</a>　<a href="https://github.com/leedcee/restaurant-delivery-microservices/blob/main/api/openapi.yaml">OpenAPI ↗</a>
-</td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="https://github.com/leedcee/uplinkwatch"><img width="74" src="./assets/signal.svg" alt="📡" /></a></td>
-<td>
-<strong><a href="https://github.com/leedcee/uplinkwatch">UplinkWatch</a></strong> · диагностика доступности сайтов
-<p>Написал монитор, который проверяет сайт прямо с компьютера пользователя под Windows. На панели видно, где оборвалось соединение и совпадает ли содержимое страницы с ожидаемым.</p>
-<code>DNS → TCP → TLS → HTTP → Content</code>
-<p><a href="https://github.com/leedcee/uplinkwatch/blob/main/docs/images/local-dashboard.png">Панель мониторинга ↗</a>　<a href="https://github.com/leedcee/uplinkwatch/releases">Релизы ↗</a></p>
-</td>
-</tr>
-</table>
-
-### Инструменты
-
-**Бэкенд**　Go · chi · pgx · PostgreSQL · ClickHouse · REST · SSE<br>
-**Наблюдаемость**　OpenTelemetry · Prometheus · Grafana · Loki · Tempo<br>
-**Сборка и тесты**　Docker · Linux · GitHub Actions · Playwright
-
-<details>
-<summary>Что проверяю перед релизом</summary>
-
-- Что произойдёт, если два покупателя одновременно закажут последнюю порцию?
-- Получит ли клиент пропущенные события после переподключения к SSE?
-- Можно ли восстановить базу из резервной копии и проверить целостность данных?
-
-[Документация платформы доставки](https://github.com/leedcee/restaurant-delivery-microservices/tree/main/docs) · [Инструкции по устранению сбоев в UplinkWatch](https://github.com/leedcee/uplinkwatch/tree/main/docs/runbooks)
-
-</details>
+<picture><source media="(max-width: 760px)" srcset="./assets/stack-mobile.svg"><img width="100%" src="./assets/stack.svg" alt="Знаю · Go · SQL · REST · SSE · OpenAPI · TypeScript · React / Использую · PostgreSQL · pgx · chi · Docker · Linux · GitHub Actions · Prometheus · Grafana · OpenTelemetry · Playwright / Изучаю · Распределённые системы · Отказоустойчивость"></picture>
